@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>IA de Pesquisa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding-top: 50px;
+    }
+    .container {
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input[type="text"] {
+      width: 80%;
+      padding: 12px;
+      font-size: 16px;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+    #resposta {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Assistente de Pesquisa IA</h1>
+    <input type="text" id="pergunta" placeholder="Digite sua pergunta aqui...">
+    <button onclick="responder()">Pesquisar</button>
+    <div id="resposta"></div>
+  </div>
+
+  <script>
+    function responder() {
+      let pergunta = document.getElementById("pergunta").value;
+      let resposta = document.getElementById("resposta");
+
+      // Simulação de resposta — aqui você conectaria com uma IA de verdade
+      if (pergunta.trim() === "") {
+        resposta.innerHTML = "Por favor, digite uma pergunta.";
+      } else {
+        resposta.innerHTML = "🤖 Pensando... (essa é uma resposta simulada para: '<em>" + pergunta + "</em>')";
+      }
+    }
+  </script>
+</body>
+</html>
